@@ -1,97 +1,69 @@
-# Ahmed Ihsan
-**Software Engineer**  
-Email: [demha1245@gmail.com](mailto:demha1245@gmail.com) | Phone: +9647516274515  
-[LinkedIn](https://linkedin.com/in/ahmed-ihsan-690a82201) | [GitHub](https://github.com/Ahmed-Ihsan)
+<h1 align="center">Ahmed Ihsan</h1>
+
+<p align="center">
+  <b>Software engineer · Machine learning for cybersecurity</b><br>
+  Intrusion detection · ML-assisted security testing · Local-LLM agents · Full-stack products
+</p>
+
+<p align="center">
+  <a href="https://ahmed-ihsan.github.io/Ahmed.Ihsan.io/"><img alt="Website" src="https://img.shields.io/badge/Website-portfolio-0A66C2?style=flat-square"></a>
+  <a href="https://linkedin.com/in/ahmed-ihsan-690a82201"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ahmed--ihsan-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.kaggle.com/ahmedihsan"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-Notebooks%20Expert-20BEFF?style=flat-square&logo=kaggle&logoColor=white"></a>
+  <a href="mailto:demha1245@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-demha1245%40gmail.com-555?style=flat-square&logo=gmail&logoColor=white"></a>
+</p>
 
 ---
 
-## 🛠 Professional Summary  
-Accomplished **Software Engineer** with a proven track record in **Web Development**, **Artificial Intelligence (AI)**, and **Machine Learning (ML)**. Adept at a wide range of programming languages and technologies, with expertise in **Computer Vision**, **Natural Language Processing (NLP)**, and **Data Analysis**. Recognized for driving innovation and delivering cutting-edge solutions to improve system performance and optimize operational efficiency. Strong problem-solving abilities, technical leadership, and a commitment to continuous learning in advanced technologies.
+I design and ship machine-learning systems for network defence: real-time intrusion detection, ML-assisted vulnerability scanning, and detectors evaluated against zero-day attacks. I also build full-stack business products and IoT devices end to end.
+
+- 🛡️ **Focus:** anomaly-based intrusion detection, explainable alerts (SHAP), defensive web security testing
+- 🤖 **Also building:** offline LLM agents with LangGraph, Ollama and retrieval (RAG)
+- 🧪 **How I work:** spec-driven and AI-assisted (Claude Code, OpenSpec), with automated tests and CI as the quality gate
+- 📍 Baghdad, Iraq · Arabic (native), English (working proficiency)
+
+## Featured work
+
+### Security and machine learning
+
+| Project | What it does | Stack |
+|---|---|---|
+| **mini-NIDS** | Real-time network intrusion detector: 59-feature flows scored by a fusion of four unsupervised models, integrity-checked model loading, explained alerts, Suricata/Zeek hooks | Python · scikit-learn · Scapy · systemd |
+| **HybridIDS** (research paper) | Two-stage IDS: XGBoost for known traffic, anomaly ensemble for low-confidence flows. Weighted F1 0.998 on CICIDS2017; 83.6% detection on attack families held out of training | XGBoost · PyTorch · SHAP |
+| **WebTesterV7** | Defensive web scanner with a 21-stage pipeline (SQLi, XSS, SSRF, IDOR, TLS…), XGBoost risk ranking and SARIF/HTML/PDF reports | Python · XGBoost · Docker |
+| **Botnet traffic classifier** | VAE-encoder + MLP ensemble classifying IoT traffic into 11 classes, served over REST and WebSockets, with a local-LLM analyst writing incident reports | TensorFlow · FastAPI · Ollama |
+
+<sub>These repositories are private; code and demos are available on request.</sub>
+
+### Open-source projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**LTar**](https://github.com/Ahmed-Ihsan/LTar) | Offline Arabic–English legal translator: Translator and Auditor agents in a LangGraph loop, grounded by ChromaDB retrieval and a deterministic legal glossary | Python · LangGraph · Ollama |
+| [**project-management-MVP**](https://github.com/Ahmed-Ihsan/project-management-MVP) | Arabic-first project management system with RBAC, task boards, offline sync and Playwright e2e tests | NestJS · Prisma · React |
+| [**Pharmacies-MVP**](https://github.com/Ahmed-Ihsan/Pharmacies-MVP) | Drug catalogue, inventory and point of sale with a layered service architecture and migrations | FastAPI · SQLAlchemy · React |
+| [**Dental-clinic-MVP**](https://github.com/Ahmed-Ihsan/Dental-clinic-MVP) | Right-to-left clinic system: patients, appointments, billing, payroll and instalments | Flask · React |
+| [**inventory-MVP**](https://github.com/Ahmed-Ihsan/inventory-MVP) | Instalment sales and stock platform with JWT auth and barcode/QR scanning, shipped as Docker image and Windows executable | FastAPI · React · Docker |
+| [**Game-space**](https://github.com/Ahmed-Ihsan/Game-space) | 3D browser space-combat game with voxel planets and a WebSocket multiplayer server | TypeScript · React Three Fiber |
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| **Languages** | Python · TypeScript/JavaScript · C/C++ · SQL |
+| **Machine learning** | scikit-learn · XGBoost · PyTorch · TensorFlow/Keras · SHAP · Optuna · OpenCV · YOLO |
+| **AI agents** | LangGraph · Ollama · ChromaDB (RAG) |
+| **Security** | Scapy · PyShark · CICFlowMeter · Suricata · Zeek · Nmap · Nuclei · OWASP ZAP · ELK · MITRE ATT&CK · YARA |
+| **Backend** | FastAPI · Flask · NestJS · Django · SQLAlchemy · Prisma · PostgreSQL |
+| **Frontend** | React · Vite · Tailwind CSS · i18next (RTL) · Three.js |
+| **Delivery** | Docker · GitHub Actions · nginx · systemd · pytest · Vitest · Playwright |
+| **IoT** | Arduino · ESP32/ESP8266 · MQTT |
+
+## Highlights
+
+- 🏅 **Kaggle Notebooks Expert** · 5 medals · peak global rank 3,167 · BirdCLEF 2024: 505th of 974 teams (solo)
+- 🎓 **B.Sc. Computer Technology Engineering**, Al-Hikma University College, Baghdad
+- 📜 Google Cloud: Introduction to Responsible AI · SkillUp: Mastering TensorFlow, Cyber Security
 
 ---
 
-## 💼 Professional Experience
-
-### **Learn with Work**  
-**Software Engineer**  
-📅 2022  
-- Completed courses in **Data Engineering**, **Deep Learning with TensorFlow**, and **System Integration and Management Engineering (SIME)**.
-- Developed advanced proficiency in **React** for frontend development and **API Pipeline Development** for modern web applications.
-- Gained expertise in **SIEM** and the **ELK Stack** (Elasticsearch, Logstash, Kibana) for data aggregation, analysis, and visualization.
-
-📅 2021 - 2022  
-- Spearheaded the development of cutting-edge projects in **IoT**, **AI**, and **Computer Vision**.
-- Designed and implemented scalable web applications using **Flask**, **Node.js**, and **Django** with dynamic databases.
-- Led advanced ML and deep learning projects focusing on **object detection**, **feature extraction**, and **image compression** using **autoencoder neural networks**.
-- Developed AI-driven solutions for real-time **security threat detection** and blockchain technologies using **Hyperledger Fabric**.
-
-📅 2020 - 2021  
-- Directed cross-functional teams in delivering high-impact technical projects in **AI**, **IoT**, and **Machine Learning**.
-- Delivered **AI-based solutions** for medical data analysis to streamline diagnostics and improve healthcare outcomes.
-- Managed smart home automation projects using AI to enhance user experiences through predictive technologies.
-
-📅 2019 - 2020  
-- Designed web applications for **IoT systems**, integrating real-time device tracking and smart home automation.
-- Built secure, robust web platforms to support IoT device connectivity and automation.
-
----
-
-## 🎓 Education  
-**Bachelor’s Degree in Computer Technology Engineering**  
-_Alhikma University College_  
-*Focused on AI, Machine Learning, Network Security, and Deep Learning*
-
----
-
-## 📜 Certifications  
-- **C++** - Sololearn  
-- **Java** - Sololearn  
-- **Python for Data Science** - Sololearn  
-- **Intermediate Machine Learning** - Kaggle  
-- **Mastering TensorFlow** - SkillUp  
-- **Cyber Security** - SkillUp  
-- **Introduction to Responsible AI** - Google Cloud  
-
----
-
-## 📂 Projects  
-- **Web Application for Student Information System (SIS):**  
-  Developed a software solution to manage and organize student data, enhancing accessibility and data management efficiency.
-  
-- **AI Security Attack Detection:**  
-  Engineered algorithms to identify and mitigate real-time security threats.
-  
-- **Photo Forgery Detection:**  
-  Built an AI system for image forgery detection to ensure digital image authenticity.
-  
-- **Detecting Autism with AI:**  
-  Applied ML models for early autism diagnosis, providing valuable healthcare tools.
-  
-- **Heart Disease Detection with AI:**  
-  Created an AI-based system for early detection of heart disease, improving diagnostic accuracy.
-  
-- **Object Detection:**  
-  Implemented systems for object classification in images/videos using computer vision.
-
----
-
-## 🏆 Awards and Honors  
-- **Kaggle Achievements:**  
-  - **Kaggle Notebooks Expert**  
-  - **Rank:** 3,635 out of 61,541  
-  - **Medals:** 5  
-  - **Highest Rank:** 3,167  
-
----
-
-## 🛠 Tools & Technologies  
-- **Version Control Systems:** Git, SVN  
-- **IDEs:** Google Colab, Visual Studio Code, Jupyter Notebook  
-- **Text Editors:** Sublime Text, Atom, Emacs  
-- **Command-line Interfaces:** Bash, Zsh, PowerShell  
-
----
-
-## 🌐 Languages  
-- **English:** Good  
-- **Arabic:** Native
+<p align="center"><i>Open to roles in ML security, detection engineering and backend engineering. Reach me by <a href="mailto:demha1245@gmail.com">email</a> or <a href="https://linkedin.com/in/ahmed-ihsan-690a82201">LinkedIn</a>.</i></p>
