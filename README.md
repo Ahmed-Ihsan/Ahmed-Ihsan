@@ -1,8 +1,8 @@
 <h1 align="center">Ahmed Ihsan</h1>
 
 <p align="center">
-  <b>Software engineer · Machine learning for cybersecurity</b><br>
-  Intrusion detection · ML-assisted security testing · Local-LLM agents · Full-stack products
+  <b>AI & Cybersecurity Research Engineer</b><br>
+  Machine Learning · Network Intrusion Detection · Anomaly Detection · Security Engineering
 </p>
 
 <p align="center">
@@ -14,12 +14,24 @@
 
 ---
 
-I design and ship machine-learning systems for network defence: real-time intrusion detection, ML-assisted vulnerability scanning, and detectors evaluated against zero-day attacks. I also build full-stack business products and IoT devices end to end.
+I build and evaluate machine-learning systems for defensive security, with a primary focus on network intrusion detection. My work spans anomaly detection, model architecture experiments, traffic analysis, and the engineering required to turn experimental detectors into reliable systems. I also develop backend applications, AI-powered tools, and IoT projects.
 
-- 🛡️ **Focus:** anomaly-based intrusion detection, explainable alerts (SHAP), defensive web security testing
-- 🤖 **Also building:** offline LLM agents with LangGraph, Ollama and retrieval (RAG)
-- 🧪 **How I work:** spec-driven and AI-assisted (Claude Code, OpenSpec), with automated tests and CI as the quality gate
-- 📍 Baghdad, Iraq · Arabic (native), English (working proficiency)
+- 🛡️ **Primary focus:** Network Intrusion Detection Systems (NIDS), anomaly detection, false-positive reduction, and detection engineering
+- 🧪 **Research approach:** controlled experiments, explicit baselines, held-out scenarios, reproducible evaluation, and honest reporting of negative results
+- 🤖 **Additional interests:** local AI systems, agentic workflows, retrieval-augmented generation, and computer vision
+- 🧰 **Engineering practice:** Python-first development, automated testing, containerization, and documented system design
+
+## Research focus
+
+| Area | Current questions |
+|---|---|
+| **Anomaly detection** | How do density-based, reconstruction-based, and boundary-based detectors behave on real network traffic? |
+| **Ensemble architectures** | When do MoE, hierarchical routing, and dynamic expert selection improve on a single-model baseline? |
+| **False-positive control** | How can alert rates be reduced without hiding low-volume or infrequent attacks? |
+| **Traffic representation** | How do flow aggregation, host-level features, and host-service granularity affect detection? |
+| **Evaluation reliability** | Do improvements persist across devices, time periods, clean controls, and held-out attack scenarios? |
+
+These are active research directions, not claims that every approach has been validated or deployed. Experimental results are reported with their test conditions and limitations.
 
 ## Featured work
 
@@ -27,43 +39,48 @@ I design and ship machine-learning systems for network defence: real-time intrus
 
 | Project | What it does | Stack |
 |---|---|---|
-| **mini-NIDS** | Real-time network intrusion detector: 59-feature flows scored by a fusion of four unsupervised models, integrity-checked model loading, explained alerts, Suricata/Zeek hooks | Python · scikit-learn · Scapy · systemd |
-| **HybridIDS** (research paper) | Two-stage IDS: XGBoost for known traffic, anomaly ensemble for low-confidence flows. Weighted F1 0.998 on CICIDS2017; 83.6% detection on attack families held out of training | XGBoost · PyTorch · SHAP |
-| **WebTesterV7** | Defensive web scanner with a 21-stage pipeline (SQLi, XSS, SSRF, IDOR, TLS…), XGBoost risk ranking and SARIF/HTML/PDF reports | Python · XGBoost · Docker |
-| **Botnet traffic classifier** | VAE-encoder + MLP ensemble classifying IoT traffic into 11 classes, served over REST and WebSockets, with a local-LLM analyst writing incident reports | TensorFlow · FastAPI · Ollama |
+| **mini-NIDS** | Local network intrusion-detection project focused on flow-based features, anomaly scoring, model evaluation, and operational alerting | Python · scikit-learn · Scapy |
+| **HybridIDS** | Two-stage intrusion-detection research combining supervised classification with anomaly-based analysis; reported evaluation includes attack families held out from training | XGBoost · PyTorch · SHAP |
+| **WebTesterV7** | Defensive web-security scanner with a staged testing pipeline, risk ranking, and structured reports | Python · XGBoost · Docker |
+| **Botnet traffic classifier** | IoT traffic classification service with an API and analyst-oriented incident reporting workflow | TensorFlow · FastAPI · Ollama |
 
-<sub>These repositories are private; code and demos are available on request.</sub>
+<sub>Some security research repositories are private; further technical details or demonstrations can be shared where appropriate.</sub>
 
-### Open-source projects
+### Other projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**LTar**](https://github.com/Ahmed-Ihsan/LTar) | Offline Arabic–English legal translator: Translator and Auditor agents in a LangGraph loop, grounded by ChromaDB retrieval and a deterministic legal glossary | Python · LangGraph · Ollama |
-| [**project-management-MVP**](https://github.com/Ahmed-Ihsan/project-management-MVP) | Arabic-first project management system with RBAC, task boards, offline sync and Playwright e2e tests | NestJS · Prisma · React |
-| [**Pharmacies-MVP**](https://github.com/Ahmed-Ihsan/Pharmacies-MVP) | Drug catalogue, inventory and point of sale with a layered service architecture and migrations | FastAPI · SQLAlchemy · React |
-| [**Dental-clinic-MVP**](https://github.com/Ahmed-Ihsan/Dental-clinic-MVP) | Right-to-left clinic system: patients, appointments, billing, payroll and instalments | Flask · React |
-| [**inventory-MVP**](https://github.com/Ahmed-Ihsan/inventory-MVP) | Instalment sales and stock platform with JWT auth and barcode/QR scanning, shipped as Docker image and Windows executable | FastAPI · React · Docker |
-| [**Game-space**](https://github.com/Ahmed-Ihsan/Game-space) | 3D browser space-combat game with voxel planets and a WebSocket multiplayer server | TypeScript · React Three Fiber |
+| [**LTar**](https://github.com/Ahmed-Ihsan/LTar) | Offline Arabic–English legal translation workflow using retrieval and specialized agents | Python · LangGraph · Ollama |
+| [**project-management-MVP**](https://github.com/Ahmed-Ihsan/project-management-MVP) | Arabic-first project management system with role-based access and end-to-end tests | NestJS · Prisma · React |
+| [**Pharmacies-MVP**](https://github.com/Ahmed-Ihsan/Pharmacies-MVP) | Pharmacy catalogue, inventory, and point-of-sale application | FastAPI · SQLAlchemy · React |
+| [**Dental-clinic-MVP**](https://github.com/Ahmed-Ihsan/Dental-clinic-MVP) | RTL clinic-management application for patients, appointments, and billing | Flask · React |
+| [**inventory-MVP**](https://github.com/Ahmed-Ihsan/inventory-MVP) | Inventory and instalment-sales platform with barcode/QR workflows | FastAPI · React · Docker |
+| [**Game-space**](https://github.com/Ahmed-Ihsan/Game-space) | Browser-based 3D space game with multiplayer functionality | TypeScript · React Three Fiber |
 
-## Tech stack
+## Technical toolkit
 
 | Area | Tools |
 |---|---|
 | **Languages** | Python · TypeScript/JavaScript · C/C++ · SQL |
 | **Machine learning** | scikit-learn · XGBoost · PyTorch · TensorFlow/Keras · SHAP · Optuna · OpenCV · YOLO |
-| **AI agents** | LangGraph · Ollama · ChromaDB (RAG) |
-| **Security** | Scapy · PyShark · CICFlowMeter · Suricata · Zeek · Nmap · Nuclei · OWASP ZAP · ELK · MITRE ATT&CK · YARA |
-| **Backend** | FastAPI · Flask · NestJS · Django · SQLAlchemy · Prisma · PostgreSQL |
-| **Frontend** | React · Vite · Tailwind CSS · i18next (RTL) · Three.js |
-| **Delivery** | Docker · GitHub Actions · nginx · systemd · pytest · Vitest · Playwright |
+| **AI systems** | LangGraph · Ollama · ChromaDB · RAG |
+| **Network security** | Scapy · PyShark · Suricata · Zeek · Nmap · Nuclei · OWASP ZAP · ELK · MITRE ATT&CK · YARA |
+| **Backend and data** | FastAPI · Flask · NestJS · Django · SQLAlchemy · Prisma · PostgreSQL |
+| **Frontend** | React · Vite · Tailwind CSS · Three.js |
+| **Engineering and delivery** | Docker · GitHub Actions · nginx · systemd · pytest · Vitest · Playwright |
 | **IoT** | Arduino · ESP32/ESP8266 · MQTT |
 
-## Highlights
+## Background
 
 - 🏅 **Kaggle Notebooks Expert** · 5 medals · peak global rank 3,167 · BirdCLEF 2024: 505th of 974 teams (solo)
 - 🎓 **B.Sc. Computer Technology Engineering**, Al-Hikma University College, Baghdad
-- 📜 Google Cloud: Introduction to Responsible AI · SkillUp: Mastering TensorFlow, Cyber Security
+- 📜 Google Cloud: Introduction to Responsible AI · SkillUp: Mastering TensorFlow · Cyber Security
 
 ---
 
-<p align="center"><i>Open to roles in ML security, detection engineering and backend engineering. Reach me by <a href="mailto:demha1245@gmail.com">email</a> or <a href="https://linkedin.com/in/ahmed-ihsan-690a82201">LinkedIn</a>.</i></p>
+<p align="center"><i>Interested in machine-learning security, detection engineering, applied AI research, and backend engineering.</i></p>
+<p align="center">
+  <a href="mailto:demha1245@gmail.com">Email</a> ·
+  <a href="https://linkedin.com/in/ahmed-ihsan-690a82201">LinkedIn</a> ·
+  <a href="https://ahmed-ihsan.github.io/Ahmed.Ihsan.io/">Portfolio</a>
+</p>
