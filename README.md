@@ -33,29 +33,25 @@ I build and evaluate machine-learning systems for defensive security, with a pri
 
 These are active research directions, not claims that every approach has been validated or deployed. Experimental results are reported with their test conditions and limitations.
 
-## Featured work
+## Featured public projects
 
-### Security and machine learning
-
-| Project | What it does | Stack |
+| Project | What it demonstrates | Stack |
 |---|---|---|
-| **mini-NIDS** | Local network intrusion-detection project focused on flow-based features, anomaly scoring, model evaluation, and operational alerting | Python · scikit-learn · Scapy |
-| **HybridIDS** | Two-stage intrusion-detection research combining supervised classification with anomaly-based analysis; reported evaluation includes attack families held out from training | XGBoost · PyTorch · SHAP |
-| **WebTesterV7** | Defensive web-security scanner with a staged testing pipeline, risk ranking, and structured reports | Python · XGBoost · Docker |
-| **Botnet traffic classifier** | IoT traffic classification service with an API and analyst-oriented incident reporting workflow | TensorFlow · FastAPI · Ollama |
+| [**mini-NIDS**](https://github.com/Ahmed-Ihsan/mini-NIDS) | Local NIDS product-hardening work around a frozen, evidence-backed detector: artifact integrity checks, reproducible evaluation, operational lifecycle, and explicit limitations | Python · scikit-learn · Scapy |
+| [**project-management-MVP**](https://github.com/Ahmed-Ihsan/project-management-MVP) | Arabic-first project-management application with RBAC, task boards, offline workflows, and automated end-to-end testing | NestJS · Prisma · React · Playwright |
+| [**Personal portfolio**](https://github.com/Ahmed-Ihsan/Ahmed.Ihsan.io) | Portfolio website and project index | Web |
 
-<sub>Some security research repositories are private; further technical details or demonstrations can be shared where appropriate.</sub>
+## Selected private work
 
-### Other projects
+The following projects are maintained as private repositories and are not presented as publicly inspectable open-source work.
 
-| Project | What it does | Stack |
+| Project | Focus | Stack |
 |---|---|---|
-| [**LTar**](https://github.com/Ahmed-Ihsan/LTar) | Offline Arabic–English legal translation workflow using retrieval and specialized agents | Python · LangGraph · Ollama |
-| [**project-management-MVP**](https://github.com/Ahmed-Ihsan/project-management-MVP) | Arabic-first project management system with role-based access and end-to-end tests | NestJS · Prisma · React |
-| [**Pharmacies-MVP**](https://github.com/Ahmed-Ihsan/Pharmacies-MVP) | Pharmacy catalogue, inventory, and point-of-sale application | FastAPI · SQLAlchemy · React |
-| [**Dental-clinic-MVP**](https://github.com/Ahmed-Ihsan/Dental-clinic-MVP) | RTL clinic-management application for patients, appointments, and billing | Flask · React |
-| [**inventory-MVP**](https://github.com/Ahmed-Ihsan/inventory-MVP) | Inventory and instalment-sales platform with barcode/QR workflows | FastAPI · React · Docker |
-| [**Game-space**](https://github.com/Ahmed-Ihsan/Game-space) | Browser-based 3D space game with multiplayer functionality | TypeScript · React Three Fiber |
+| **LTar** | Offline Arabic–English legal translation workflow using retrieval and specialized agents | Python · LangGraph · Ollama |
+| **Pharmacies-MVP** | Pharmacy catalogue, inventory, and point-of-sale application | FastAPI · SQLAlchemy · React |
+| **Dental-clinic-MVP** | RTL clinic-management application for patients, appointments, and billing | Flask · React |
+| **inventory-MVP** | Inventory and instalment-sales platform with barcode/QR workflows | FastAPI · React · Docker |
+| **Game-space** | Browser-based 3D space game with multiplayer functionality | TypeScript · React Three Fiber |
 
 ## Technical toolkit
 
