@@ -80,3 +80,7 @@ The following projects are maintained as private repositories and are not presen
   <a href="https://linkedin.com/in/ahmed-ihsan-690a82201">LinkedIn</a> ·
   <a href="https://ahmed-ihsan.github.io/Ahmed.Ihsan.io/">Portfolio</a>
 </p>
+
+## How to evaluate a project
+
+For each project, start with its README to understand the problem, scope, setup, and current status. When reviewing experimental results, check the dataset, evaluation split, baseline, and stated limitations before comparing metrics. If an implementation or result is not publicly available, it is intentionally not presented as independently verified.
