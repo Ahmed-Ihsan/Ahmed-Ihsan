@@ -1,86 +1,40 @@
-<h1 align="center">Ahmed Ihsan</h1>
-
 <p align="center">
-  <b>AI & Cybersecurity Research Engineer</b><br>
-  Machine Learning · Network Intrusion Detection · Anomaly Detection · Security Engineering
+  <img src="./assets/header.svg" width="100%" alt="Ahmed Ihsan Ali. I build software that watches, and I publish where it fails.">
 </p>
 
 <p align="center">
-  <a href="https://ahmed-ihsan.github.io/Ahmed.Ihsan.io/"><img alt="Website" src="https://img.shields.io/badge/Website-portfolio-0A66C2?style=flat-square"></a>
-  <a href="https://linkedin.com/in/ahmed-ihsan-690a82201"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-ahmed--ihsan-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.kaggle.com/ahmedihsan"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-Notebooks%20Expert-20BEFF?style=flat-square&logo=kaggle&logoColor=white"></a>
-  <a href="mailto:demha1245@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-demha1245%40gmail.com-555?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://ahmed-ihsan.github.io/Ahmed.Ihsan.io/"><img src="./assets/link-portfolio.svg" width="24%" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/ahmed-ihsan-690a82201"><img src="./assets/link-linkedin.svg" width="24%" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/ahmedihsan"><img src="./assets/link-kaggle.svg" width="24%" alt="Kaggle"></a>
+  <a href="mailto:demha1245@gmail.com"><img src="./assets/link-email.svg" width="24%" alt="Email"></a>
 </p>
 
----
+I'm a software engineer in Baghdad. Most of what I make has the same job: look at something all day and speak up when it matters. Speaking up is the easy part. Staying quiet the rest of the time is what I work on.
 
-I build and evaluate machine-learning systems for defensive security, with a primary focus on network intrusion detection. My work spans anomaly detection, model architecture experiments, traffic analysis, and the engineering required to turn experimental detectors into reliable systems. I also develop backend applications, AI-powered tools, and IoT projects.
+<p dir="rtl">مهندس برمجيات من بغداد. معظم ما أبنيه له وظيفة واحدة: أن يراقب طوال اليوم ويتكلم حين يستحق الأمر. الكلام سهل، أما الصمت في بقية الوقت فهو ما أعمل عليه.</p>
 
-- 🛡️ **Primary focus:** Network Intrusion Detection Systems (NIDS), anomaly detection, false-positive reduction, and detection engineering
-- 🧪 **Research approach:** controlled experiments, explicit baselines, held-out scenarios, reproducible evaluation, and honest reporting of negative results
-- 🤖 **Additional interests:** local AI systems, agentic workflows, retrieval-augmented generation, and computer vision
-- 🧰 **Engineering practice:** Python-first development, automated testing, containerization, and documented system design
+## Four things that watch
 
-## Research focus
+<a href="https://github.com/Ahmed-Ihsan/mini-NIDS"><img src="./assets/network.svg" width="100%" alt="mini-NIDS watches the network. It caught 6,999 of 7,018 attack flows in one live local test. Where it fails: it also flagged all 20 normal sessions, and later missed most bare port probes."></a>
 
-| Area | Current questions |
-|---|---|
-| **Anomaly detection** | How do density-based, reconstruction-based, and boundary-based detectors behave on real network traffic? |
-| **Ensemble architectures** | When do MoE, hierarchical routing, and dynamic expert selection improve on a single-model baseline? |
-| **False-positive control** | How can alert rates be reduced without hiding low-volume or infrequent attacks? |
-| **Traffic representation** | How do flow aggregation, host-level features, and host-service granularity affect detection? |
-| **Evaluation reliability** | Do improvements persist across devices, time periods, clean controls, and held-out attack scenarios? |
+<a href="https://github.com/Ahmed-Ihsan/mini-HIDS"><img src="./assets/containers.svg" width="100%" alt="mini-HIDS watches containers. It learns what each one does for 72 hours, then alerts on anything new. Where it fails: its false-alarm rate is still being measured."></a>
 
-These are active research directions, not claims that every approach has been validated or deployed. Experimental results are reported with their test conditions and limitations.
+<a href="https://github.com/Ahmed-Ihsan/Drons-Detection"><img src="./assets/sky.svg" width="100%" alt="Drone tracking watches the sky and aims where a drone is going, with a median error of 8.6 pixels half a second ahead. Where it fails: with no drone in view it still follows something in 8 percent of frames on one clip and 33 percent on another."></a>
 
-## Featured public projects
+<a href="https://github.com/Ahmed-Ihsan/deskpilot"><img src="./assets/screen.svg" width="100%" alt="deskpilot watches my screen and asks before every click. It runs on local models. Where it fails: if the goal text is visible on screen it tends to click that, and the approval step catches it."></a>
 
-| Project | What it demonstrates | Stack |
-|---|---|---|
-| [**mini-NIDS**](https://github.com/Ahmed-Ihsan/mini-NIDS) | Local NIDS product-hardening work around a frozen, evidence-backed detector: artifact integrity checks, reproducible evaluation, operational lifecycle, and explicit limitations | Python · scikit-learn · Scapy |
-| [**project-management-MVP**](https://github.com/Ahmed-Ihsan/project-management-MVP) | Arabic-first project-management application with RBAC, task boards, offline workflows, and automated end-to-end testing | NestJS · Prisma · React · Playwright |
-| [**Personal portfolio**](https://github.com/Ahmed-Ihsan/Ahmed.Ihsan.io) | Portfolio website and project index | Web |
+<sub>Numbers come from each project's own documentation, where the test conditions are written down. The drawings are illustrations, not live data.</sub>
 
-## Selected private work
+## One that writes
 
-The following projects are maintained as private repositories and are not presented as publicly inspectable open-source work.
+<a href="https://github.com/Ahmed-Ihsan/ntech"><img src="./assets/magazine.svg" width="100%" alt="NTech, an Arabic technology magazine that rebuilds itself every three hours from open sources, translated into Arabic, about eighty stories per issue."></a>
 
-| Project | Focus | Stack |
-|---|---|---|
-| **LTar** | Offline Arabic–English legal translation workflow using retrieval and specialized agents | Python · LangGraph · Ollama |
-| **Pharmacies-MVP** | Pharmacy catalogue, inventory, and point-of-sale application | FastAPI · SQLAlchemy · React |
-| **Dental-clinic-MVP** | RTL clinic-management application for patients, appointments, and billing | Flask · React |
-| **inventory-MVP** | Inventory and instalment-sales platform with barcode/QR workflows | FastAPI · React · Docker |
-| **Game-space** | Browser-based 3D space game with multiplayer functionality | TypeScript · React Three Fiber |
+## What I'm trying to find out
 
-## Technical toolkit
+- Can a detector notice a small attack without crying wolf all day?
+- When a detector fails, is the model wrong, or was the traffic already distorted when it was collected?
+- Do graph models really beat a well-tuned XGBoost when both get the same test?
 
-| Area | Tools |
-|---|---|
-| **Languages** | Python · TypeScript/JavaScript · C/C++ · SQL |
-| **Machine learning** | scikit-learn · XGBoost · PyTorch · TensorFlow/Keras · SHAP · Optuna · OpenCV · YOLO |
-| **AI systems** | LangGraph · Ollama · ChromaDB · RAG |
-| **Network security** | Scapy · PyShark · Suricata · Zeek · Nmap · Nuclei · OWASP ZAP · ELK · MITRE ATT&CK · YARA |
-| **Backend and data** | FastAPI · Flask · NestJS · Django · SQLAlchemy · Prisma · PostgreSQL |
-| **Frontend** | React · Vite · Tailwind CSS · Three.js |
-| **Engineering and delivery** | Docker · GitHub Actions · nginx · systemd · pytest · Vitest · Playwright |
-| **IoT** | Arduino · ESP32/ESP8266 · MQTT |
+<img src="./assets/path.svg" width="100%" alt="2018 Arduino and ESP prototypes, 2019 web apps and computer vision, 2020 data analysis, 2023 SIEM and ELK, 2025 machine learning for network security.">
 
-## Background
-
-- 🏅 **Kaggle Notebooks Expert** · 5 medals · peak global rank 3,167 · BirdCLEF 2024: 505th of 974 teams (solo)
-- 🎓 **B.Sc. Computer Technology Engineering**, Al-Hikma University College, Baghdad
-- 📜 Google Cloud: Introduction to Responsible AI · SkillUp: Mastering TensorFlow · Cyber Security
-
----
-
-<p align="center"><i>Interested in machine-learning security, detection engineering, applied AI research, and backend engineering.</i></p>
-<p align="center">
-  <a href="mailto:demha1245@gmail.com">Email</a> ·
-  <a href="https://linkedin.com/in/ahmed-ihsan-690a82201">LinkedIn</a> ·
-  <a href="https://ahmed-ihsan.github.io/Ahmed.Ihsan.io/">Portfolio</a>
-</p>
-
-## How to evaluate a project
-
-For each project, start with its README to understand the problem, scope, setup, and current status. When reviewing experimental results, check the dataset, evaluation split, baseline, and stated limitations before comparing metrics. If an implementation or result is not publicly available, it is intentionally not presented as independently verified.
+If you have traffic that breaks a detector, [send it to me](mailto:demha1245@gmail.com). That is the most useful thing you can give me.
